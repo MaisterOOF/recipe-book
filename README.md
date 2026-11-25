@@ -5,3 +5,4 @@ My personal recipe collection. Each recipe is a Markdown file in the `recipes/` 
 ## Recipes
 
 - [Pancakes](recipes/pancakes.md)
+- Seljanka (coming soon)
