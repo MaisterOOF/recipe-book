@@ -3,6 +3,7 @@
 ## Ingredients
 - 4 tbsp kama flour
 - 400 ml kefir or buttermilk
+- 1 tbsp honey
 - Handful of fresh berries
 
 ## Instructions
