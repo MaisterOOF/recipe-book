@@ -1,6 +1,6 @@
 # Kama
 
-### Ingredients
+## Ingredients
 - 4 tbsp kama flour
 - 400 ml kefir or buttermilk
 - Handful of fresh berries
